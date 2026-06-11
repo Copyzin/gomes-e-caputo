@@ -1,0 +1,15 @@
+# Artefatos de validacao local
+.playwright-mcp/
+*.jpeg
+*.screenshot.png
+h1-zoom.png
+
+# Sistema
+Thumbs.db
+.DS_Store
+
+# Documentos internos da agencia (nao fazem parte do repo do cliente)
+landing-patterns.md
+client-briefing-template.md
+noise effect.md
+whatsapp-bubble-button.md

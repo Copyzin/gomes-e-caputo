@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Erro 404 — Gomes &amp; Caputo Advogados</title>
+  <link rel="icon" type="image/png" href="assets/images/logo-full.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#1A1A1A',
+            'ink-2': '#4A4A4A',
+            'ink-3': '#767676',
+            'ink-4': '#A8A29C',
+            line: '#E5E1DA',
+            'line-strong': '#D5CFC6',
+            surface: '#FAF9F6',
+            sunken: '#F3F1EB',
+            graphite: '#161616',
+            bronze: '#8A6F4D',
+            'bronze-soft': '#B49B77',
+            whatsapp: '#25D366',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            body: ['Outfit', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css?v=3">
+
+  <style>
+    /* Entrada simples via CSS, sem main.js (a 404 nao tem o DOM da home) */
+    .err-in { opacity: 0; transform: translateY(22px); animation: errIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .err-in--2 { animation-delay: 0.12s; }
+    .err-in--3 { animation-delay: 0.24s; }
+    @keyframes errIn { to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) {
+      .err-in { opacity: 1; transform: none; animation: none; }
+    }
+    .err-amp {
+      position: absolute;
+      right: -0.06em;
+      bottom: -0.32em;
+      z-index: 1;
+      font-size: clamp(18rem, 46vw, 50rem);
+      line-height: 1;
+      font-style: italic;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(255, 255, 255, 0.07);
+      pointer-events: none;
+      user-select: none;
+    }
+    .err-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.95rem 1.9rem;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      border-radius: 9999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #fff;
+      transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+    }
+    .err-btn:hover { background: #fff; color: var(--ink); transform: translateY(-2px); }
+    .err-btn:active { transform: scale(0.98); }
+  </style>
+</head>
+<body class="bg-graphite font-body text-white antialiased">
+
+  <main class="relative flex min-h-[100dvh] items-center overflow-hidden"
+        style="background: radial-gradient(120% 90% at 78% 12%, #1C1C1B 0%, #161616 55%, #121212 100%);">
+    <span class="hero-corner hero-corner--bl" aria-hidden="true">+</span>
+    <span class="hero-corner hero-corner--br" aria-hidden="true">+</span>
+    <div class="err-amp font-display" aria-hidden="true">&amp;</div>
+
+    <div class="wrap relative z-10 py-24">
+      <p class="eyebrow err-in">Erro 404</p>
+      <h1 class="err-in err-in--2 mt-7 max-w-2xl font-display text-5xl font-medium leading-[1.05] tracking-tight sm:text-6xl">
+        Esta página não foi <em class="font-normal italic text-bronze-soft">encontrada</em>.
+      </h1>
+      <p class="err-in err-in--2 mt-6 max-w-md text-base font-light leading-relaxed text-white/65">
+        O endereço pode ter mudado ou nunca existiu. Volte ao início para encontrar o que procura.
+      </p>
+      <div class="err-in err-in--3 mt-10">
+        <a class="err-btn" href="/">Voltar ao início</a>
+      </div>
+    </div>
+
+    <p class="absolute bottom-7 left-0 right-0 z-10 px-8 text-center text-[0.7rem] leading-relaxed text-white/35">
+      Site desenvolvido por
+      <a href="https://almeidaescaladigital.com/" target="_blank" rel="noopener" class="text-bronze-soft underline decoration-bronze-soft/40 underline-offset-2 transition-colors hover:text-white">Almeida Escala Digital</a>.
+      Todos os direitos reservados.
+    </p>
+  </main>
+
+</body>
+</html>

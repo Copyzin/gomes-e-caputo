@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gomes &amp; Caputo Advogados — Advocacia em Ubá/MG · Empresarial, Trabalhista, Cível e Previdenciário</title>
+  <meta name="description" content="Gomes & Caputo Advogados, em Ubá – MG. Atuação empresarial preventiva, trabalhista, cível e previdenciária, com análise criteriosa e atendimento direto pelo WhatsApp.">
+  <link rel="icon" type="image/png" href="assets/images/logo-full.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gomes &amp; Caputo Advogados — Advocacia em Ubá/MG">
+  <meta property="og:description" content="Atuação empresarial, trabalhista, cível e previdenciária em Ubá e região. Fale com a equipe pelo WhatsApp.">
+  <meta property="og:locale" content="pt_BR">
+  <!-- TODO: og:image 1200x630 quando o cliente enviar a arte -->
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0" rel="stylesheet">
+
+  <!-- Tailwind CDN + config inline -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#1A1A1A',
+            'ink-2': '#4A4A4A',
+            'ink-3': '#767676',
+            'ink-4': '#A8A29C',
+            line: '#E5E1DA',
+            'line-strong': '#D5CFC6',
+            surface: '#FAF9F6',
+            sunken: '#F3F1EB',
+            graphite: '#161616',
+            bronze: '#8A6F4D',
+            'bronze-soft': '#B49B77',
+            whatsapp: '#25D366',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            body: ['Outfit', 'system-ui', 'sans-serif'],
+          },
+          letterSpacing: {
+            'extra': '0.32em',
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css?v=9">
+
+  <!-- GSAP 3 + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/main.js?v=1" defer></script>
+
+  <!-- Dados estruturados -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Gomes & Caputo Advogados",
+    "description": "Escritório de advocacia em Ubá - MG. Atuação empresarial, trabalhista, cível e previdenciária.",
+    "telephone": "+5532991952598",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Carlos Peixoto Filho, 123 - Loja 19",
+      "addressLocality": "Ubá",
+      "addressRegion": "MG",
+      "postalCode": "36500-097",
+      "addressCountry": "BR"
+    },
+    "areaServed": "Ubá e região, Minas Gerais"
+  }
+  </script>
+</head>
+<body class="bg-surface font-body text-ink-2 antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header id="siteHeader">
+    <div class="wrap wrap--wide flex items-center justify-between gap-6 py-5">
+      <a href="#top" class="brand" aria-label="Gomes e Caputo Advogados — início">
+        <span class="brand-name font-display">Gomes <span class="brand-amp">&amp;</span> Caputo</span>
+        <span class="brand-sub">Advogados</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 nav-links" aria-label="Navegação principal">
+        <a href="#escritorio">O escritório</a>
+        <a href="#areas">Áreas de atuação</a>
+        <a href="#metodo">Como atuamos</a>
+        <a href="#localizacao">Localização</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+
+      <a class="header-cta hidden md:inline-flex items-center gap-2 whitespace-nowrap"
+         href="https://wa.me/5532991952598?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica."
+         target="_blank" rel="noopener">
+        <span class="wa-ico wa-ico--current" aria-hidden="true"></span>
+        Falar no WhatsApp
+      </a>
+
+      <button id="menuToggle" class="md:hidden" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="menu-bar" aria-hidden="true"></span>
+        <span class="menu-bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MENU MOBILE (splash) ============ -->
+  <div id="mobileMenu" class="md:hidden" aria-hidden="true">
+    <div class="flex h-full flex-col justify-between px-7 pb-10 pt-28">
+      <nav aria-label="Menu mobile">
+        <ol class="mobile-nav-list">
+          <li data-menu-item><a href="#escritorio"><span class="mobile-nav-index">01</span>O escritório</a></li>
+          <li data-menu-item><a href="#areas"><span class="mobile-nav-index">02</span>Áreas de atuação</a></li>
+          <li data-menu-item><a href="#metodo"><span class="mobile-nav-index">03</span>Como atuamos</a></li>
+          <li data-menu-item><a href="#localizacao"><span class="mobile-nav-index">04</span>Localização</a></li>
+          <li data-menu-item><a href="#faq"><span class="mobile-nav-index">05</span>Dúvidas frequentes</a></li>
+        </ol>
+      </nav>
+      <div>
+        <a data-menu-cta class="btn-whatsapp w-full justify-center"
+           href="https://wa.me/5532991952598?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica."
+           target="_blank" rel="noopener">
+          <span class="wa-ico" aria-hidden="true"></span>
+          Falar no WhatsApp
+        </a>
+        <p class="mobile-menu-meta">Rua Carlos Peixoto Filho, 123 · Loja 19<br>Centro, Ubá – MG</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section id="top" class="hero relative min-h-[100dvh] overflow-hidden bg-graphite text-white" data-hero>
+    <span class="hero-corner hero-corner--tl" aria-hidden="true">+</span>
+    <span class="hero-corner hero-corner--tr" aria-hidden="true">+</span>
+    <span class="hero-corner hero-corner--bl" aria-hidden="true">+</span>
+    <span class="hero-corner hero-corner--br" aria-hidden="true">+</span>
+    <img class="hero-logo" src="assets/images/logo-icon.png" alt="" aria-hidden="true">
+
+    <div class="wrap wrap--wide relative z-10 flex min-h-[100dvh] flex-col justify-center pb-40 pt-32">
+      <p class="eyebrow" data-anim="hero-eyebrow">Advocacia — Ubá · Minas Gerais</p>
+
+      <h1 class="mt-7 max-w-3xl font-display text-5xl font-medium leading-[1.04] tracking-tight text-white sm:text-6xl lg:text-7xl" data-anim="hero-title">
+        Clareza jurídica para proteger <em class="font-normal italic text-bronze-soft">o que você construiu.</em>
+      </h1>
+
+      <p class="mt-8 max-w-xl text-base font-light leading-relaxed text-white/70 sm:text-lg" data-anim="hero-sub">
+        Atuação empresarial, trabalhista, cível e previdenciária em Ubá e região — com análise criteriosa, comunicação direta e acompanhamento próximo, do primeiro contato à conclusão do caso.
+      </p>
+
+      <div class="mt-11 flex flex-wrap items-center gap-5" data-anim="hero-cta">
+        <a class="btn-whatsapp hero-whatsapp-cta whitespace-nowrap px-8 sm:px-10"
+           href="https://wa.me/5532991952598?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica."
+           target="_blank" rel="noopener">
+          <span class="wa-ico" aria-hidden="true"></span>
+          Falar no WhatsApp
+        </a>
+        <a class="hero-secondary" href="#areas">
+          Conhecer as áreas
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_downward</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-meta wrap wrap--wide" data-anim="hero-meta">
+      <span>Rua Carlos Peixoto Filho, 123 · Loja 19 — Centro, Ubá/MG</span>
+      <span class="hero-meta-sep" aria-hidden="true"></span>
+      <span>Atendimento presencial e a distância</span>
+    </div>
+  </section>
+
+  <!-- ============ FRAME EDITORIAL (secoes de conteudo) ============ -->
+  <div class="frame">
+
+    <!-- Credenciais -->
+    <section id="credenciais" class="bg-sunken full-bleed-bg">
+      <div class="wrap grid grid-cols-1 md:grid-cols-3">
+        <div class="cred-item" data-anim="cred-item">
+          <span class="material-symbols-outlined cred-icon" aria-hidden="true">balance</span>
+          <h2 class="cred-title font-display">Consultivo e contencioso</h2>
+          <p class="cred-desc">Prevenção, negociação e, quando necessário, defesa firme em juízo.</p>
+        </div>
+        <div class="cred-item" data-anim="cred-item">
+          <span class="material-symbols-outlined cred-icon" aria-hidden="true">forum</span>
+          <h2 class="cred-title font-display">Atendimento direto</h2>
+          <p class="cred-desc">Seu caso é conduzido pelos próprios advogados, sem intermediários.</p>
+        </div>
+        <div class="cred-item" data-anim="cred-item">
+          <span class="material-symbols-outlined cred-icon" aria-hidden="true">public</span>
+          <h2 class="cred-title font-display">Presencial e a distância</h2>
+          <p class="cred-desc">No escritório, no Centro de Ubá, ou por videochamada e WhatsApp.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre o escritorio -->
+    <section id="escritorio" class="py-20 md:py-28">
+      <div class="wrap grid grid-cols-1 items-center gap-12 md:grid-cols-[5fr_1px_6fr] md:gap-0">
+        <figure class="md:pr-12" data-anim="about-image">
+          <div class="ph aspect-[4/5]">
+            <!-- TODO: substituir pela foto profissional dos socios / do escritorio -->
+            <img src="assets/images/logo-full.png" alt="Logotipo Gomes & Caputo Advogados" class="ph-logo" loading="lazy">
+            <span class="ph-label">Foto · espaço reservado</span>
+          </div>
+          <figcaption class="ph-caption">Gomes &amp; Caputo · Centro, Ubá – MG</figcaption>
+        </figure>
+
+        <div class="frame-divider hidden self-stretch md:block" aria-hidden="true"></div>
+
+        <div class="md:pl-12" data-anim="about-text">
+          <p class="kicker">O escritório</p>
+          <h2 class="section-heading font-display">Advocacia próxima,<br>conduzida <em class="italic">pelos sócios</em>.</h2>
+          <p class="mt-8 text-lg font-light leading-relaxed text-ink" data-anim="text-trace">
+            O Gomes &amp; Caputo nasceu da convicção de que boa advocacia é advocacia próxima: cada caso recebe análise criteriosa, comunicação sem juridiquês e uma estratégia construída para a realidade de quem nos procura.
+          </p>
+          <p class="mt-6 max-w-[58ch] leading-relaxed text-ink-3">
+            Atendemos empresas e pessoas físicas de Ubá e região nas áreas empresarial, trabalhista, cível e previdenciária — priorizando a prevenção do conflito e, quando o litígio é inevitável, conduzindo-o com preparo e transparência.
+          </p>
+          <ul class="about-points mt-9">
+            <li>Análise individualizada de cada caso, sem soluções de prateleira</li>
+            <li>Retorno objetivo sobre riscos, prazos e caminhos possíveis</li>
+            <li>Acompanhamento contínuo pelo WhatsApp durante todo o processo</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Areas de atuacao -->
+    <section id="areas" class="py-20 md:py-28">
+      <div class="wrap">
+        <div class="mb-14 flex flex-col gap-6 md:mb-16 md:flex-row md:items-end md:justify-between" data-anim="section-title">
+          <div>
+            <p class="kicker">Áreas de atuação</p>
+            <h2 class="section-heading font-display">Quatro frentes,<br>uma mesma <em class="italic">conduta</em>.</h2>
+          </div>
+          <p class="max-w-sm text-sm leading-relaxed text-ink-3">
+            Da prevenção empresarial ao benefício previdenciário: escolha o tema e fale direto com a equipe.
+          </p>
+        </div>
+
+        <div class="areas-list">
+          <article class="area-row group" data-anim="service-row">
+            <div class="area-id">
+              <span class="area-num font-display">01</span>
+              <h3 class="area-name font-display">Empresarial</h3>
+              <span class="area-tag">Preventiva</span>
+            </div>
+            <p class="area-desc">Consultoria preventiva para empresas: contratos, rotinas societárias, conformidade trabalhista do empregador e redução de riscos antes que se tornem litígio.</p>
+            <a class="area-link" href="https://wa.me/5532991952598?text=Ol%C3%A1!%20Gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20na%20%C3%A1rea%20empresarial." target="_blank" rel="noopener">
+              Conversar sobre seu caso
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="area-row group" data-anim="service-row">
+            <div class="area-id">
+              <span class="area-num font-display">02</span>
+              <h3 class="area-name font-display">Trabalhista</h3>
+              <span class="area-tag">Generalista</span>
+            </div>
+            <p class="area-desc">Atuação para empregadores e trabalhadores: reclamações, defesas, acordos, verbas rescisórias e orientação para relações de trabalho mais seguras.</p>
+            <a class="area-link" href="https://wa.me/5532991952598?text=Ol%C3%A1!%20Gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20na%20%C3%A1rea%20trabalhista." target="_blank" rel="noopener">
+              Conversar sobre seu caso
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="area-row group" data-anim="service-row">
+            <div class="area-id">
+              <span class="area-num font-display">03</span>
+              <h3 class="area-name font-display">Cível</h3>
+              <span class="area-tag">Generalista</span>
+            </div>
+            <p class="area-desc">Contratos, responsabilidade civil, cobranças, questões de família e sucessões — da negociação extrajudicial à condução completa do processo.</p>
+            <a class="area-link" href="https://wa.me/5532991952598?text=Ol%C3%A1!%20Gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20na%20%C3%A1rea%20c%C3%ADvel." target="_blank" rel="noopener">
+              Conversar sobre seu caso
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="area-row group" data-anim="service-row">
+            <div class="area-id">
+              <span class="area-num font-display">04</span>
+              <h3 class="area-name font-display">Previdenciário</h3>
+              <span class="area-tag">Generalista</span>
+            </div>
+            <p class="area-desc">Aposentadorias, benefícios por incapacidade, pensões e revisões junto ao INSS, tanto no caminho administrativo quanto no judicial.</p>
+            <a class="area-link" href="https://wa.me/5532991952598?text=Ol%C3%A1!%20Gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20na%20%C3%A1rea%20previdenci%C3%A1ria." target="_blank" rel="noopener">
+              Conversar sobre seu caso
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como atuamos -->
+    <section id="metodo" class="bg-sunken full-bleed-bg py-20 md:py-28">
+      <div class="wrap">
+        <div class="mb-14 md:mb-16" data-anim="section-title">
+          <p class="kicker">Como atuamos</p>
+          <h2 class="section-heading font-display">Três passos, <em class="italic">nenhum atalho</em>.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-12 md:grid-cols-3 md:gap-0 md:divide-x md:divide-line">
+          <div class="step-item md:pr-10" data-anim="step-item">
+            <span class="step-num font-display" aria-hidden="true">01</span>
+            <h3 class="step-title font-display">Primeiro contato</h3>
+            <p class="step-desc">Você chama no WhatsApp e conta, em poucas linhas, a sua situação. Indicamos os documentos necessários e o formato da primeira conversa.</p>
+          </div>
+          <div class="step-item md:px-10" data-anim="step-item">
+            <span class="step-num font-display" aria-hidden="true">02</span>
+            <h3 class="step-title font-display">Análise criteriosa</h3>
+            <p class="step-desc">Estudamos os documentos e o cenário do caso e devolvemos um parecer objetivo: riscos, prazos e os caminhos realmente viáveis.</p>
+          </div>
+          <div class="step-item md:pl-10" data-anim="step-item">
+            <span class="step-num font-display" aria-hidden="true">03</span>
+            <h3 class="step-title font-display">Estratégia e condução</h3>
+            <p class="step-desc">Definida a estratégia, conduzimos cada etapa com comunicação constante — você sabe, a qualquer momento, em que pé está o seu caso.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manifesto / quote -->
+    <section id="manifesto" class="bg-graphite full-bleed-bg py-24 text-white md:py-32">
+      <div class="wrap grid grid-cols-1 gap-14 md:grid-cols-[5fr_7fr] md:gap-20">
+        <div data-anim="diff-list">
+          <p class="kicker kicker--dark">Compromissos</p>
+          <ul class="diff-list mt-8">
+            <li>Atendimento direto com os sócios</li>
+            <li>Comunicação clara, sem juridiquês</li>
+            <li>Prevenção antes do litígio</li>
+            <li>Honorários definidos com transparência</li>
+          </ul>
+        </div>
+        <div class="flex flex-col justify-center" data-anim="diff-quote">
+          <blockquote>
+            <p class="font-display text-3xl font-normal italic leading-snug text-white sm:text-4xl" data-anim="text-trace" data-trace-end="outline" data-trace-stagger-ms="22">
+              "O bom direito se constrói antes do conflito. Quando ele é inevitável, se vence com preparo."
+            </p>
+            <footer class="quote-author">Gomes &amp; Caputo · Advogados</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Localizacao -->
+    <section id="localizacao" class="py-20 md:py-28">
+      <div class="wrap grid grid-cols-1 gap-12 md:grid-cols-[5fr_1px_7fr] md:gap-0">
+        <div class="md:pr-12" data-anim="loc-info">
+          <p class="kicker">Localização</p>
+          <h2 class="section-heading font-display">No Centro <em class="italic">de Ubá</em>.</h2>
+
+          <address class="loc-block mt-10">
+            <span class="loc-label">Endereço</span>
+            <p class="loc-value">Rua Carlos Peixoto Filho, 123 · Loja 19<br>Centro, Ubá – MG · CEP 36500-097</p>
+          </address>
+
+          <div class="loc-block">
+            <span class="loc-label">Contato</span>
+            <p class="loc-value">
+              <a class="loc-link" href="https://wa.me/5532991952598" target="_blank" rel="noopener">(32) 99195-2598 · WhatsApp</a><br>
+              <a class="loc-link" href="tel:+5532991952598">(32) 99195-2598 · Telefone</a>
+            </p>
+          </div>
+
+          <div class="loc-block">
+            <span class="loc-label">Atendimento</span>
+            <!-- TODO: confirmar horario de atendimento com o cliente -->
+            <p class="loc-value">Segunda a sexta, em horário comercial<br>Demais horários sob agendamento</p>
+          </div>
+
+          <div class="mt-10 flex flex-wrap gap-4">
+            <a class="btn-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua+Carlos+Peixoto+Filho,+123,+Centro,+Ub%C3%A1+-+MG,+36500-097" target="_blank" rel="noopener">
+              <span class="material-symbols-outlined" aria-hidden="true">near_me</span>
+              Ver rotas
+            </a>
+            <a class="btn-outline" href="https://wa.me/5532991952598?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener">
+              <span class="material-symbols-outlined" aria-hidden="true">event_available</span>
+              Agendar atendimento
+            </a>
+          </div>
+        </div>
+
+        <div class="frame-divider hidden self-stretch md:block" aria-hidden="true"></div>
+
+        <div class="md:pl-12" data-anim="loc-map">
+          <div class="map-shell">
+            <iframe
+              title="Mapa — Gomes e Caputo Advogados, Centro de Ubá/MG"
+              src="https://www.google.com/maps?q=Rua%20Carlos%20Peixoto%20Filho%2C%20123%20-%20Centro%2C%20Ub%C3%A1%20-%20MG%2C%2036500-097&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-20 md:py-28">
+      <div class="wrap grid grid-cols-1 gap-12 md:grid-cols-[4fr_8fr] md:gap-20">
+        <div data-anim="section-title">
+          <p class="kicker">Dúvidas frequentes</p>
+          <h2 class="section-heading font-display">Antes de <em class="italic">nos chamar</em>.</h2>
+          <p class="mt-6 max-w-[36ch] text-sm leading-relaxed text-ink-3">Não encontrou a sua dúvida? Fale direto com a equipe pelo WhatsApp.</p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <details class="faq-item" data-anim="faq-item">
+            <summary><span>Como funciona o primeiro contato?</span><span class="faq-mark" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>Você chama no WhatsApp e conta brevemente a sua situação. A partir daí, indicamos os documentos necessários e o formato da primeira conversa — presencial, por videochamada ou pelo próprio WhatsApp.</p></div>
+          </details>
+          <details class="faq-item" data-anim="faq-item">
+            <summary><span>O escritório atende empresas e pessoas físicas?</span><span class="faq-mark" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>Sim. Atendemos empresas em consultoria preventiva e contencioso, e pessoas físicas em demandas trabalhistas, cíveis e previdenciárias.</p></div>
+          </details>
+          <details class="faq-item" data-anim="faq-item">
+            <summary><span>Vocês atendem fora de Ubá?</span><span class="faq-mark" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>Sim. O atendimento presencial acontece no Centro de Ubá – MG, e casos de outras cidades são conduzidos a distância, por videochamada e WhatsApp.</p></div>
+          </details>
+          <details class="faq-item" data-anim="faq-item">
+            <summary><span>Quais documentos devo separar para a primeira conversa?</span><span class="faq-mark" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>Depende da área: contratos e holerites no trabalhista, extratos e laudos do INSS no previdenciário, contratos e comprovantes no cível e empresarial. Na primeira conversa indicamos exatamente o que será necessário para o seu caso.</p></div>
+          </details>
+          <details class="faq-item" data-anim="faq-item">
+            <summary><span>Como são definidos os honorários?</span><span class="faq-mark" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>Os honorários são definidos após a análise do caso, conforme a complexidade e os parâmetros da OAB, e apresentados com transparência antes de qualquer contratação.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section id="contato" class="cta-final full-bleed-bg bg-graphite py-24 text-white md:py-32">
+      <div class="wrap flex flex-col items-start gap-10 md:flex-row md:items-center md:justify-between" data-anim="final-cta">
+        <div>
+          <p class="kicker kicker--dark">Próximo passo</p>
+          <h2 class="mt-5 max-w-2xl font-display text-4xl font-medium leading-[1.08] tracking-tight text-white sm:text-5xl">
+            Seu caso merece uma <em class="font-normal italic text-bronze-soft">análise criteriosa</em>.
+          </h2>
+          <p class="mt-6 max-w-md font-light leading-relaxed text-white/65">
+            Fale com a equipe pelo WhatsApp e receba a orientação inicial para o próximo passo — sem formulários, sem espera.
+          </p>
+        </div>
+        <a class="btn-whatsapp hero-whatsapp-cta whitespace-nowrap px-8 sm:px-10"
+           href="https://wa.me/5532991952598?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20an%C3%A1lise%20do%20meu%20caso."
+           target="_blank" rel="noopener">
+          <span class="wa-ico" aria-hidden="true"></span>
+          Falar no WhatsApp
+        </a>
+      </div>
+    </section>
+
+  </div>
+  <!-- ============ /FRAME ============ -->
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="grid grid-cols-1 gap-14 py-16 md:grid-cols-[5fr_3fr_4fr] md:gap-10 md:py-20">
+        <div>
+          <a href="#top" class="brand brand--footer" aria-label="Gomes e Caputo Advogados — voltar ao início">
+            <span class="brand-name font-display">Gomes <span class="brand-amp">&amp;</span> Caputo</span>
+            <span class="brand-sub">Advogados</span>
+          </a>
+          <p class="mt-6 max-w-[40ch] text-sm font-light leading-relaxed text-white/55">
+            Advocacia empresarial, trabalhista, cível e previdenciária em Ubá – MG. Atendimento presencial e a distância.
+          </p>
+        </div>
+
+        <nav aria-label="Navegação do rodapé">
+          <h3 class="footer-heading">Navegação</h3>
+          <ul class="footer-nav">
+            <li><a href="#escritorio">O escritório</a></li>
+            <li><a href="#areas">Áreas de atuação</a></li>
+            <li><a href="#metodo">Como atuamos</a></li>
+            <li><a href="#localizacao">Localização</a></li>
+            <li><a href="#faq">Dúvidas frequentes</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h3 class="footer-heading">Contato</h3>
+          <ul class="footer-contact">
+            <li>
+              <a href="https://wa.me/5532991952598" target="_blank" rel="noopener">(32) 99195-2598 · WhatsApp</a>
+            </li>
+            <li>
+              <a href="tel:+5532991952598">(32) 99195-2598 · Telefone</a>
+            </li>
+            <li>Rua Carlos Peixoto Filho, 123 · Loja 19<br>Centro, Ubá – MG · 36500-097</li>
+          </ul>
+          <div class="mt-7 flex items-center gap-5">
+            <a href="https://wa.me/5532991952598" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-link social-link--whatsapp">
+              <span class="social-mask social-mask--whatsapp" aria-hidden="true"></span>
+            </a>
+            <!-- TODO: confirmar @ do Instagram do escritorio -->
+            <a href="#" aria-label="Instagram (em breve)" class="social-link social-link--instagram">
+              <span class="social-mask social-mask--instagram" aria-hidden="true"></span>
+            </a>
+            <!-- TODO: confirmar perfil do LinkedIn do escritorio -->
+            <a href="#" aria-label="LinkedIn (em breve)" class="social-link social-link--linkedin">
+              <span class="social-mask social-mask--linkedin" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <p>© 2026 Gomes &amp; Caputo Advogados. Todos os direitos reservados.</p>
+        <p class="footer-credit">
+          Site desenvolvido por <a href="https://almeidaescaladigital.com/" target="_blank" rel="noopener">Almeida Escala Digital</a>. Todos os direitos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ MOBILE STICKY BAR ============ -->
+  <div id="mobileStickyBar" class="md:hidden">
+    <a class="sticky-cta"
+       href="https://wa.me/5532991952598?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica."
+       target="_blank" rel="noopener">
+      <span class="wa-ico" aria-hidden="true"></span>
+      Falar no WhatsApp
+    </a>
+  </div>
+
+  <!-- ============ WHATSAPP FAB ============ -->
+  <a id="whatsappFab"
+     href="https://wa.me/5532991952598?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica."
+     target="_blank" rel="noopener" aria-label="Fale conosco no WhatsApp">
+    <span class="wa-ico wa-ico--lg" aria-hidden="true"></span>
+  </a>
+
+  <!-- ============ WHATSAPP CHAT WIDGET (desktop) ============ -->
+  <div id="waWidget" class="wa-widget hidden md:block"
+    data-teaser-delay="10000"
+    data-msg1="Olá! Sou a assistente virtual do Gomes &amp; Caputo. Tem alguma dúvida? Escolha um tema abaixo ou fale direto com a equipe."
+    data-msg2="Oi, tudo bem? Posso adiantar algumas respostas por aqui. Toque numa dúvida abaixo para começar."
+    data-msg3="Olá! Veja as dúvidas mais comuns abaixo, ou fale com a equipe no WhatsApp quando quiser."
+    data-end="Ficou com outra dúvida? É só falar com a equipe no WhatsApp."
+    data-faqs='[]'>
+    <div class="wa-panel">
+      <div class="wa-scroll" id="waScroll">
+        <div class="wa-thread" id="waThread"></div>
+        <div class="wa-quick" id="waQuick" aria-label="Dúvidas frequentes"></div>
+      </div>
+      <a class="wa-cta" href="https://wa.me/5532991952598?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+    <button type="button" class="wa-close" id="waClose" aria-label="Fechar conversa"></button>
+  </div>
+
+  <!-- WhatsApp teaser (convite de descanso, desktop) -->
+  <div id="waTeaser" class="wa-teaser hidden md:block">
+    <button type="button" class="wa-teaser-bubble" id="waTeaserOpen">Olá, como posso ajudar?</button>
+    <button type="button" class="wa-teaser-x" id="waTeaserClose" aria-label="Dispensar mensagem"></button>
+  </div>
+
+</body>
+</html>
